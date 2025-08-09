@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <title>About us</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="icon" type="image/x-icon" href="images/logophotography.png">
+</head>
+
+<body>
+    <div id="header-placeholder"></div>
+    <script>
+        fetch('header.html')
+            .then(response => {
+                if (!response.ok) {
+                    throw new Error('Network response was not ok');
+                }
+                return response.text();
+            })
+            .then(data => {
+                document.getElementById('header-placeholder').innerHTML = data;
+            })
+            .catch(error => console.error('Error fetching header:', error));
+    </script>
+            <h1>About us :</h1>
+
+    <main class="maiiin">
+        <p>Our goal at Batoul Photography is to capture the world one image at a time. Greetings. Our love of
+            photography inspires us to use our cameras to tell stories and explore new perspectives. Every image, no
+            matter the size, captures a unique moment that we believe should be cherished forever.Our team is dedicated
+            to capturing exceptional images that elevate, move, and connect with audiences. We are here to make every
+            photography essential, whether you are looking for news events, professional photography, or simply
+            beautiful art for your home. Join us as we take a visual tour of the world through our eyes.</p>
+       
+            <!-- <h1>About the owner :</h1>
+        <p id="owner">Batool Shini is a fourth year computer science student in <a href="https://www.birzeit.edu/en">Birzeit
+                university</a>.</p> -->
+    </main>
+
+    <div id="footer-placeholder"></div>
+    <script>
+        fetch('footer.html')
+            .then(response => {
+                if (!response.ok) {
+                    throw new Error('Network response was not ok');
+                }
+                return response.text();
+            })
+            .then(data => {
+                document.getElementById('footer-placeholder').innerHTML = data;
+            })
+            .catch(error => console.error('Error fetching footer:', error));
+    </script>
+</body>
+
+</html>

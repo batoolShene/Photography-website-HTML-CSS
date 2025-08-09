@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Notable Projects</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="icon" type="image/x-icon" href="images/logophotography.png">
+</head>
+
+<body>
+    <div id="header-placeholder"></div>
+    <script>
+        fetch('header.html')
+            .then(response => {
+                if (!response.ok) {
+                    throw new Error('Network response was not ok');
+                }
+                return response.text();
+            })
+            .then(data => {
+                document.getElementById('header-placeholder').innerHTML = data;
+            })
+            .catch(error => console.error('Error fetching header:', error));
+    </script>
+            <h1>Projects</h1>
+
+    <main>
+        <section>
+            <h2>Graduation &#127891;</h2>
+            <p>This graduation project captures the essence of academic achievement and the joy of completing a
+                significant milestone. Featuring candid moments and formal portraits, this collection showcases the
+                proud graduates in their cap and gown, celebrating their success with friends and family. The images
+                highlight the emotions and achievements of the day, creating lasting memories of a momentous occasion.
+            </p>
+            <img src="images/graduationproj.jpg" alt="Graduation Ceremony">
+        </section>
+        <section>
+            <h2>New Born Photoshoot &#x1F476;</h2>
+            <p>This new born photoshoot project is dedicated to capturing the delicate beauty and innocence of a newborn
+                baby. Each session focuses on the tender moments between the baby and their family, with close-up shots
+                and heartfelt portraits that highlight the baby's first days. The collection emphasizes the joy and
+                wonder of welcoming a new life into the world, preserving these precious early moments for parents to
+                cherish forever.</p>
+            <img src="images/newBornproj.jpg" alt="New Born Photoshoot">
+        </section>
+
+        <section>
+            <h2>Wedding &#x1F470; &#x1F935;</h2>
+            <p>Our wedding photography project focuses on capturing the love, joy, and beauty of one of life's most
+                cherished events. From the intimate moments of the bride and groom to the vibrant celebrations with
+                family and friends, this collection features stunning images of the ceremony, reception, and all the
+                special details that make each wedding unique. Each photograph is designed to tell the story of the
+                couple's special day, preserving their memories for years to come.</p>
+            <img src="images/weddingproj.jpg" alt="Wedding Celebration">
+        </section>
+
+    </main>
+    <div id="footer-placeholder"></div>
+    <script>
+        fetch('footer.html')
+            .then(response => {
+                if (!response.ok) {
+                    throw new Error('Network response was not ok');
+                }
+                return response.text();
+            })
+            .then(data => {
+                document.getElementById('footer-placeholder').innerHTML = data;
+            })
+            .catch(error => console.error('Error fetching footer:', error));
+    </script>
+</body>
+
+</html>
